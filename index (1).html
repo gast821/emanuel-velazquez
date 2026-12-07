@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Proyecto personal de informática: un poco sobre mí.">
+  <title>Informática | Un poco sobre mí</title>
+  <style>
+    :root {
+      --azul: #101c35;
+      --azul-claro: #263d60;
+      --dorado: #d6b879;
+      --fondo: #f4f5f8;
+      --texto: #26334b;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body { font-family: Arial, Helvetica, sans-serif; background: var(--fondo); color: var(--texto); line-height: 1.7; }
+    header {
+      background: var(--azul); color: white; padding: 20px 8%;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px;
+    }
+    header h2 { letter-spacing: 2px; color: var(--dorado); }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: white; text-decoration: none; font-size: 14px; }
+    nav a:hover { color: var(--dorado); }
+    .inicio {
+      min-height: 430px; padding: 70px 20px; text-align: center; color: white;
+      background: linear-gradient(135deg, var(--azul), var(--azul-claro));
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+    }
+    .inicio h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); margin-bottom: 18px; line-height: 1.2; }
+    .inicio h1 span { color: var(--dorado); }
+    .inicio p { max-width: 650px; color: #dce3ef; }
+    .boton {
+      display: inline-block; margin-top: 25px; padding: 12px 24px; border-radius: 5px;
+      background: var(--dorado); color: var(--azul); text-decoration: none; font-weight: bold;
+    }
+    section { padding: 65px 10%; text-align: center; scroll-margin-top: 20px; }
+    section h2 { color: #142440; font-size: 2rem; margin-bottom: 18px; }
+    section > p { max-width: 760px; margin: auto; }
+    .tarjetas {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px; margin-top: 30px;
+    }
+    .tarjeta {
+      background: white; padding: 28px 20px; border-radius: 10px;
+      box-shadow: 0 4px 15px #15243a12; border-bottom: 3px solid var(--dorado);
+    }
+    .tarjeta h3 { color: #172b4a; margin-bottom: 10px; }
+    .tarjeta p { font-size: 14px; }
+    .enlaces a { color: #263d60; font-weight: bold; text-decoration: none; }
+    .enlaces a:hover { color: #a77e36; }
+    footer { background: var(--azul); color: white; text-align: center; padding: 25px; font-size: 13px; }
+    @media (max-width: 600px) {
+      header { justify-content: center; text-align: center; }
+      nav { justify-content: center; gap: 12px; }
+      section { padding: 48px 7%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>INFORMÁTICA</h2>
+    <nav aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#informacion">Información</a>
+      <a href="#datos">Datos</a>
+      <a href="#enlaces">Enlaces</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="inicio" id="inicio">
+      <h1>Un poco <span>sobre mí</span></h1>
+      <p>Bienvenido a mi página personal. Aquí podrás conocer un poco más sobre mí, mis intereses, mis estudios y mis objetivos.</p>
+      <a class="boton" href="#informacion">Conóceme</a>
+    </div>
+
+    <section id="informacion">
+      <h2>Sobre mí</h2>
+      <p>¡Hola! Mi nombre es <strong>[ESCRIBE TU NOMBRE]</strong>. Soy estudiante y esta página forma parte de mi proyecto de informática. En este espacio quiero compartir información sobre mí y mis intereses.</p>
+    </section>
+
+    <section id="datos">
+      <h2>Mis datos e intereses</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Mis estudios</h3>
+          <p>[Escribe dónde estudias y qué estudias.]</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Mis intereses</h3>
+          <p>[Escribe tus pasatiempos y actividades favoritas.]</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Mis objetivos</h3>
+          <p>[Escribe qué quieres lograr en el futuro.]</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="enlaces" class="enlaces">
+      <h2>Enlaces de interés</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Google</h3>
+          <p><a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Visitar Google</a></p>
+        </article>
+        <article class="tarjeta">
+          <h3>YouTube</h3>
+          <p><a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">Visitar YouTube</a></p>
+        </article>
+        <article class="tarjeta">
+          <h3>GitHub</h3>
+          <p><a href="https://github.com" target="_blank" rel="noopener noreferrer">Visitar GitHub</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Informática | Un poco sobre mí</p>
+    <p>Proyecto personal</p>
+  </footer>
+</body>
+</html>
